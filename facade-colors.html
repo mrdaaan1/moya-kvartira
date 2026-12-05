@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e9">
+  <title>Цвета нижних фасадов · Каталог кухонь</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="facade-colors.css">
+  <script defer src="facades-data.js"></script>
+  <script defer src="facade-colors.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">к.</span><span>Каталог кухонь<small>Планировки и материалы</small></span></a>
+    <a class="quiet-button" href="index.html">Все кухни</a>
+  </header>
+  <main class="color-main">
+    <header class="color-intro">
+      <h1>Цвета нижних фасадов</h1>
+      <p>Одна кухня в двух ракурсах. Сначала «Кашемир софт тач» и «Бежевый арт», затем контрастные цвета из палитры и остальные варианты.</p>
+      <nav class="color-nav" aria-label="Разделы сравнения">
+        <a href="#favorites">Предпочтения</a>
+        <a href="#contrast">Контрастная палитра</a>
+        <a href="#light">Светлые плёнки</a>
+        <a href="#sketches">Первые эскизы</a>
+        <a href="#wood">Под дерево</a>
+      </nav>
+    </header>
+    <section class="color-section" id="favorites">
+      <h2>Первые кандидаты</h2>
+      <div class="color-grid"></div>
+      <details class="original-views">
+        <summary>Исходные фотографии кухни</summary>
+        <div id="original-pair"></div>
+      </details>
+    </section>
+    <section class="color-section" id="contrast">
+      <h2>Контрастная палитра</h2>
+      <p>Пять эскизов с однотонной матовой поверхностью. Подписи и коды TCX относятся к присланной палитре. Артикулы плёнок предстоит подобрать по физическим образцам.</p>
+      <div class="color-grid"></div>
+    </section>
+    <section class="color-section" id="light">
+      <h2>Остальные светлые плёнки</h2>
+      <p>На визуализациях светлых плёнок цоколь показан в цвет фасадов. Для «Бежевого арт» оттенок взят с реального образца, поскольку каталожные изображения двух декоров «Арт» совпадают.</p>
+      <div class="color-grid"></div>
+    </section>
+    <section class="color-section" id="sketches">
+      <h2>Первые эскизы без дерева</h2>
+      <div class="color-grid"></div>
+    </section>
+    <section class="color-section" id="wood">
+      <h2>Древесные декоры</h2>
+      <p>У каждого материала есть горизонтальный и вертикальный рисунок. Для избранного и заметок доступен <a href="facades.html">каталог древесных фасадов</a>.</p>
+      <div class="color-grid"></div>
+    </section>
+  </main>
+  <dialog id="color-viewer" aria-label="Изображение крупным планом">
+    <form method="dialog"><button class="quiet-button">Закрыть</button></form>
+    <img alt="">
+    <p></p>
+  </dialog>
+</body>
+</html>
