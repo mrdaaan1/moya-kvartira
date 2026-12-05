@@ -100,6 +100,16 @@ films.forEach(([id, name, code, description], index) => {
   add(index < 2 ? "favorites" : "light", article);
 });
 
+for (const sample of window.EXTRA_FACADE_SAMPLES) {
+  const { name, meta, desc, note, views, references, photosOnly } = sample;
+  const article = card(name, meta, desc, kitchenPair(name, { front: views[0], side: views[1] }), { note });
+  article.append(disclosure("Посмотреть образец", photoPair(name, [
+    [references[0], "Фото образца"],
+    [references[1], photosOnly ? "Второе фото образца" : "Каталожное изображение"],
+  ])));
+  add("new-samples", article);
+}
+
 for (const [id, name, reference, swatch, description] of palette) {
   add("contrast", card(name, "Ориентир из палитры · " + reference, description, renderedPair(name, id), {
     note: "Точный код плёнки ПВХ пока не найден",
