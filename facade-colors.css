@@ -99,3 +99,16 @@
   .color-grid { grid-template-columns: minmax(0, 1fr); }
   .color-pair { gap: 8px; }
 }
+.color-download {
+  display: inline-flex;
+  background: var(--green);
+  color: var(--white);
+  border-color: var(--green);
+  text-decoration: none;
+  font-size: .95rem;
+  font-weight: 600;
+}
+.color-download:hover, .color-download:focus-visible {
+  background: var(--white);
+  color: var(--green);
+}
